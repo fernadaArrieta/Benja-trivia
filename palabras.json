@@ -1,0 +1,17 @@
+{
+    "aguda": [
+        "canción", "café", "ratón", "sofá", "papel", "compás", "cerca", "camión", "bailar", "jardín",
+        "cerca", "tabú", "cajón", "café", "tercer", "carrón", "corazón", "mujer", "móvil", "cajón",
+        "pantalón", "ciclón", "caminón", "francés", "español", "fútbol", "corredor", "salón", "canción"
+    ],
+    "grave": [
+        "mesa", "árbol", "casa", "joven", "lápiz", "puerta", "teléfono", "móvil", "coche", "pluma",
+        "ratón", "silla", "mesa", "cama", "pájaro", "cerca", "diente", "olla", "estación", "carta",
+        "gato", "elefante", "carro", "viento", "juego", "cuchara", "ventana", "feliz", "tomate", "fuego"
+    ],
+    "esdrújula": [
+        "teléfono", "pájaro", "rápido", "murciélago", "matemáticas", "fantástico", "murciélago", "sílaba", "célebre", "plátano",
+        "público", "técnico", "lámpara", "pájaro", "cárcel", "sílaba", "rápido", "público", "sábana", "cápsula",
+        "médico", "técnico", "héroe", "histórico", "pájaro", "película", "lógico", "cóndor", "cómic", "plástico"
+    ]
+}

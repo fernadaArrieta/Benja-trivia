@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <title>Clasificación de Palabras</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Clasifica las Palabras</h1>
+      <div id="question"></div>
+      <div class="buttons">
+        <button onclick="checkAnswer('aguda')">Aguda</button>
+        <button onclick="checkAnswer('grave')">Grave</button>
+        <button onclick="checkAnswer('esdrújula')">Esdrújula</button>
+      </div>
+      <div id="result"></div>
+      <button id="next" onclick="nextQuestion()" style="display: none">
+        Siguiente
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

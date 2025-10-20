@@ -1,13 +1,13 @@
 {
     "aguda": [
-        "canción", "café", "ratón", "sofá", "papel", "compás", "cerca", "camión", "bailar", "jardín",
-        "cerca", "tabú", "cajón", "café", "tercer", "carrón", "corazón", "mujer", "móvil", "cajón",
-        "pantalón", "ciclón", "caminón", "francés", "español", "fútbol", "corredor", "salón", "canción"
+        "canción", "café", "ratón", "sofá",  "compás",  "camión", "bailar", "jardín",
+        "cerca", "tabú", "cajón", "café", "carrón", "corazón",  "móvil", "cajón",
+        "pantalón", "ciclón", "caminón", "francés",  "fútbol",  "salón", "ratón",  "canción", "estación"
     ],
     "grave": [
-        "mesa", "árbol", "casa", "joven", "lápiz", "puerta", "teléfono", "móvil", "coche", "pluma",
-        "ratón", "silla", "mesa", "cama", "pájaro", "cerca", "diente", "olla", "estación", "carta",
-        "gato", "elefante", "carro", "viento", "juego", "cuchara", "ventana", "feliz", "tomate", "fuego"
+        "mesa", "árbol", "casa", "joven", "lápiz", "puerta",  "móvil", "coche", "pluma",
+         "silla", "mesa", "cama", "cerca", "diente", "olla", "carta",
+        "gato", "elefante", "carro", "viento", "juego", "corredor", "español", "cuchara", "mujer","ventana", "tercer", "feliz", "tomate","papel", "cerca", "fuego"
     ],
     "esdrújula": [
         "teléfono", "pájaro", "rápido", "murciélago", "matemáticas", "fantástico", "murciélago", "sílaba", "célebre", "plátano",
